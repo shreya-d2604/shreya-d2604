@@ -1,73 +1,18 @@
-<div align="center">
+# 💫 About Me:
+🦀  wasmCloud + Rust   →  shipping real contributions & building WebAssembly components<br>🌐  MERN Stack         →  full-stack web development end to end<br>⚙️  DevOps             →  learning CI/CD, containers, and deployment workflows
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Hey,%20I'm%20Shrey%20👋&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=D6336C&center=true&vCenter=true&width=550&lines=%F0%9F%A6%80+wasmCloud+Contributor;%F0%9F%8C%90+MERN+Stack+Developer;%E2%9A%99%EF%B8%8F+Learning+DevOps" alt="Typing SVG" />
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/shreya-deshannavar-94a4482b0/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shreyymeoww@gmail.com) 
 
-</div>
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=shreya-d2604&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=shreya-d2604&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=shreya-d2604&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-<br/>
+---
+[![](https://komarev.com/ghpvc/?username=shreya-d2604&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<div align="center">
-  <img src="https://img.shields.io/badge/wasmCloud-Contributor-D6336C?style=for-the-badge&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/MERN-Developer-845EF7?style=for-the-badge&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/DevOps-Learning-15AABF?style=for-the-badge&logo=docker&logoColor=white" />
-</div>
-
-<br/>
-
-## 🔥 What I'm Currently Working On
-
-<div align="center">
-
-| | |
-|:---:|:---|
-| 🦀 | **wasmCloud + Rust** → shipping real contributions & building WebAssembly components |
-| 🌐 | **MERN Stack** → full-stack web development end to end |
-| ⚙️ | **DevOps** → learning CI/CD, containers, and deployment workflows |
-
-</div>
-
-<br/>
-
-## 🏆 Currently
-
-<div align="center">
-
-🚀 &nbsp;**wasmCloud Contributor** — actively shipping PRs and building components for the wasmCloud ecosystem
-
-</div>
-
-<br/>
-
-## 🧰 Tech Stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=rust,mongodb,express,react,nodejs,docker,git,linux&theme=light" />
-</div>
-
-<br/>
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shreya-d2604&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=D6336C&icon_color=845EF7&text_color=ffffff" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=shreya-d2604&theme=tokyonight&hide_border=true&background=00000000&ring=D6336C&fire=845EF7&currStreakLabel=D6336C" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreya-d2604&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=D6336C&text_color=ffffff" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shreya-d2604&theme=tokyo-night&hide_border=true&bg_color=00000000&color=D6336C&line=845EF7&point=ffffff" width="100%"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
-  <sub> Always building, always learning ~</sub>
-</div>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
