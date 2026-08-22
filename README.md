@@ -1,4 +1,4 @@
-# 💫 About Me:
+# Hi, I'm Shreya
 🦀  wasmCloud + Rust   →  shipping real contributions & building WebAssembly components<br>🌐  MERN Stack         →  full-stack web development end to end<br>⚙️  DevOps             →  learning CI/CD, containers, and deployment workflows
 
 
