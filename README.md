@@ -1,4 +1,4 @@
-<h1 align="center">Hey, I'm Shrey 👋</h1>
+<h1 align="center">Hey, I'm Shreya👋</h1>
 <h3 align="center">🦀 wasmCloud Contributor &nbsp;|&nbsp; 🌐 MERN Dev &nbsp;|&nbsp; ⚙️ DevOps Learner</h3>
 
 <p align="center">
